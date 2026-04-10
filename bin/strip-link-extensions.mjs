@@ -13,7 +13,7 @@
  */
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join, basename } from "node:path";
+import { join } from "node:path";
 
 const docsDir = process.argv[2];
 if (!docsDir) {
